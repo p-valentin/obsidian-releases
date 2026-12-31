@@ -87743,5 +87743,12 @@
     "author": "Gin",
     "description": "Self-hosted, single-owner Yjs CRDT real-time sync for Markdown notes and attachments across desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jhwww36-arch/yjs-realtime-sync"
+  },
+  {
+    "id": "vaultexport",
+    "name": "VaultExport",
+    "author": "Valentin Pirva",
+    "description": "Export Markdown tables, YAML frontmatter folders, and notes to CSV, JSON, styled print HTML, or multi-sheet Excel (.xlsx) locally.",
+    "repo": "p-valentin/obsidian-vaultexport"
   }
 ]
